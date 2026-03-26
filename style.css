@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #0f2027, #2c5364);
+}
+
+.container{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding:30px;
+    border-radius:15px;
+    width:380px;
+    text-align:center;
+    color:white;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    margin-bottom:5px;
+}
+
+.owner{
+    font-size:14px;
+    opacity:0.8;
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+select{
+    padding:5px;
+    border-radius:6px;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    margin-bottom:15px;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#generateBtn{
+    background:#00c6ff;
+    color:white;
+}
+
+#downloadBtn{
+    background:#00ff95;
+}
+
+#copyBtn{
+    background:#ffc107;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.qr-body{
+    margin-top:10px;
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop{
+    from{transform:scale(0.8); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* Toast */
+#toast{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#000;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:5px;
+    opacity:0;
+    transition:0.5s;
+}
